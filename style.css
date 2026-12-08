@@ -19,16 +19,36 @@ body{
 }
 
 h1{
-    margin-bottom: 20px;
+    margin-bottom: 15px;
     color: #39ff14;
 }
 
 .game-info{
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 canvas{
     border: 10px solid #84f906;
     border-radius: 20px;
     background-color: black;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+}
+.instructions{
+    margin: 15px 0;
+    color: #39ff14;
+}
+button{
+    background-color: #39ff14;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+button:hover{
+    background-color: #283718;
+    color: rgb(40, 243, 25);
 }
